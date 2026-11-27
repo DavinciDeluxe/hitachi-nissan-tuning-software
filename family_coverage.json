@@ -12,31 +12,9 @@
     "https://www.davincideluxe.it/hitachi-nissan-tuning-software",
     "https://www.aesoftech.eu/hitachi-nissan-tuning-software"
   ],
-  "matched_variants_count": 58,
+  "matched_variants_count": 59,
   "brands": {
-    "FORD": [
-      "HITACHI"
-    ],
-    "HONDA": [
-      "SH7058"
-    ],
-    "HYUNDAI": [
-      "SH7058",
-      "SH72546"
-    ],
-    "ISUZU": [
-      "SH7055",
-      "SH7058",
-      "SH7058-SH72544"
-    ],
-    "MAZDA": [
-      "SH7055",
-      "SH7059-SH7253",
-      "SH72543"
-    ],
-    "MITSUBISHI": [
-      "HITACHI",
-      "SH7055",
+    "PEUGEOT": [
       "SH7058-SH7059"
     ],
     "OPEL": [
@@ -50,22 +28,45 @@
       "SH7058-DECE02 SH7059",
       "SH7059"
     ],
+    "DACIA": [
+      "HITACHI",
+      "MEC93"
+    ],
     "VAUXHALL": [
       "SH7058-DECE02 SH7059",
       "SH7059"
     ],
-    "PEUGEOT": [
-      "SH7058-SH7059"
+    "FORD": [
+      "HITACHI"
     ],
-    "RENAULT": [
-      "HITACHI",
-      "MEC92",
-      "MEC93",
-      "SH7059"
+    "HONDA": [
+      "SH7058"
     ],
-    "DACIA": [
+    "HYUNDAI": [
+      "SH7058",
+      "SH72546"
+    ],
+    "INFINITI": [
       "HITACHI",
       "MEC93"
+    ],
+    "ISUZU": [
+      "SH7055",
+      "SH7058",
+      "SH7058-SH72544"
+    ],
+    "LINCOLN": [
+      "HITACHI"
+    ],
+    "MAZDA": [
+      "SH7055",
+      "SH7059-SH7253",
+      "SH72543"
+    ],
+    "MITSUBISHI": [
+      "HITACHI",
+      "SH7055",
+      "SH7058-SH7059"
     ],
     "NISSAN": [
       "HITACHI",
@@ -78,13 +79,20 @@
       "SH7058-SH7059",
       "SH72533 GEN2"
     ],
-    "INFINITI": [
+    "RENAULT": [
       "HITACHI",
-      "MEC93"
+      "MEC92",
+      "MEC93",
+      "SH7059"
     ],
     "ALPINE": [
       "HITACHI",
       "MEC93"
+    ],
+    "SUBARU": [
+      "HITACHI",
+      "SH7058-SH7059",
+      "SH72543"
     ],
     "SUZUKI": [
       "SH7058"
@@ -95,21 +103,7 @@
     "VOLVO": [
       "SH7058"
     ],
-    "SUBARU": [
-      "HITACHI",
-      "SH7058-SH7059",
-      "SH72543"
-    ],
-    "LINCOLN": [
-      "HITACHI"
-    ],
     "CASE IH": [
-      "SH7059"
-    ],
-    "MITSUBISHI FUSO": [
-      "SH7055"
-    ],
-    "IVECO": [
       "SH7059"
     ],
     "NEW HOLLAND": [
@@ -121,11 +115,20 @@
     "FPT INDUSTRIAL": [
       "SH7059"
     ],
-    "RENAULT TRUCKS": [
+    "HITACHI": [
       "BED434"
+    ],
+    "IVECO": [
+      "SH7059"
     ],
     "KUBOTA": [
       "SH7058"
+    ],
+    "MITSUBISHI FUSO": [
+      "SH7055"
+    ],
+    "RENAULT TRUCKS": [
+      "BED434"
     ]
   }
 }
