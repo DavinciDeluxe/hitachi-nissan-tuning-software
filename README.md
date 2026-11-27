@@ -17,27 +17,28 @@
 | **MAZDA** | 3 | `SH7055`, `SH7059-SH7253`, `SH72543` |
 | **MITSUBISHI** | 3 | `HITACHI`, `SH7055`, `SH7058-SH7059` |
 | **SUBARU** | 3 | `HITACHI`, `SH7058-SH7059`, `SH72543` |
-| **HYUNDAI** | 2 | `SH7058`, `SH72546` |
 | **CHEVROLET** | 2 | `SH7058-DECE02 SH7059`, `SH7059` |
-| **VAUXHALL** | 2 | `SH7058-DECE02 SH7059`, `SH7059` |
 | **DACIA** | 2 | `HITACHI`, `MEC93` |
+| **VAUXHALL** | 2 | `SH7058-DECE02 SH7059`, `SH7059` |
+| **HYUNDAI** | 2 | `SH7058`, `SH72546` |
 | **INFINITI** | 2 | `HITACHI`, `MEC93` |
 | **ALPINE** | 2 | `HITACHI`, `MEC93` |
+| **PEUGEOT** | 1 | `SH7058-SH7059` |
 | **FORD** | 1 | `HITACHI` |
 | **HONDA** | 1 | `SH7058` |
-| **PEUGEOT** | 1 | `SH7058-SH7059` |
+| **LINCOLN** | 1 | `HITACHI` |
 | **SUZUKI** | 1 | `SH7058` |
 | **TOYOTA** | 1 | `SH72531` |
 | **VOLVO** | 1 | `SH7058` |
-| **LINCOLN** | 1 | `HITACHI` |
 | **CASE IH** | 1 | `SH7059` |
-| **MITSUBISHI FUSO** | 1 | `SH7055` |
-| **IVECO** | 1 | `SH7059` |
 | **NEW HOLLAND** | 1 | `SH7059` |
 | **STEYR** | 1 | `SH7059` |
 | **FPT INDUSTRIAL** | 1 | `SH7059` |
-| **RENAULT TRUCKS** | 1 | `BED434` |
+| **HITACHI** | 1 | `BED434` |
+| **IVECO** | 1 | `SH7059` |
 | **KUBOTA** | 1 | `SH7058` |
+| **MITSUBISHI FUSO** | 1 | `SH7055` |
+| **RENAULT TRUCKS** | 1 | `BED434` |
 
 👉 **[Open the full Hitachi (Nissan/Infiniti/Renault) guide & test your file free at https://www.davincideluxe.fr/hitachi-nissan-tuning-software →](https://www.davincideluxe.fr/hitachi-nissan-tuning-software)**
 
