@@ -31,11 +31,7 @@
 | **TOYOTA** | 1 | `SH72531` |
 | **VOLVO** | 1 | `SH7058` |
 | **CASE IH** | 1 | `SH7059` |
-| **NEW HOLLAND** | 1 | `SH7059` |
-| **STEYR** | 1 | `SH7059` |
-| **FPT INDUSTRIAL** | 1 | `SH7059` |
 | **HITACHI** | 1 | `BED434` |
-| **IVECO** | 1 | `SH7059` |
 | **KUBOTA** | 1 | `SH7058` |
 | **MITSUBISHI FUSO** | 1 | `SH7055` |
 | **RENAULT TRUCKS** | 1 | `BED434` |
